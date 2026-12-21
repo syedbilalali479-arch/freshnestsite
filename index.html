@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freshnest Cleaning – Home & Office Cleaning in Portland</title>
+<meta name="description" content="Freshnest is a demo home and office cleaning company in Portland, OR. Recurring cleans, deep cleans and move-out cleaning with easy online quotes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--soft:#eef6f2;--mint:#d8f3e8;--ink:#122520;--mute:#5a6b66;--line:#e1ebe7;--acc:#0e9f7e;--acc2:#0b8468;--dark:#0f1f1b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.08;letter-spacing:-.025em}
+h1{font-size:clamp(40px,6vw,74px)}h2{font-size:clamp(32px,4.4vw,54px)}h3{font-size:20px;line-height:1.25}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(60px,8vw,120px)}
+.pill{display:inline-block;font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px;background:var(--mint);color:var(--acc2)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:6px 8px 6px 22px;border-radius:99px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;background:var(--acc);color:#fff}
+.btn i{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--acc);display:grid;place-items:center}
+.btn:hover{background:var(--acc2)}
+.btn.light{background:#fff;color:var(--ink)}.btn.light i{background:var(--ink);color:#fff}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:end;margin-bottom:48px}
+.head p{color:var(--mute);max-width:46ch}
+@media(max-width:800px){.head{grid-template-columns:1fr}}
+
+header.top{position:sticky;top:0;z-index:30;background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;text-decoration:none;letter-spacing:-.02em}
+.logo b{width:32px;height:32px;border-radius:10px;background:var(--acc);display:grid;place-items:center}
+header nav{display:flex;gap:28px;font-size:15px}
+header nav a{text-decoration:none;color:rgba(255,255,255,.75)}header nav a:hover{color:#fff}
+@media(max-width:880px){header nav{display:none}}
+
+.hero{position:relative;min-height:min(820px,90vh);display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,22,19,.86),rgba(9,22,19,.55) 50%,rgba(9,22,19,.1))}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:90px}
+.hero .pill{background:rgba(216,243,232,.95)}
+.hero h1{margin:22px 0 20px;max-width:13ch}
+.hero p.lead{font-size:18px;max-width:48ch;color:rgba(255,255,255,.86)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.rating{display:flex;align-items:center;gap:14px;margin-top:34px;font-size:14px;color:rgba(255,255,255,.85)}
+.av{display:flex}.av span{width:38px;height:38px;border-radius:50%;border:2px solid #fff;margin-left:-10px;display:grid;place-items:center;font-weight:700;font-size:13px;color:var(--ink)}
+.av span:first-child{margin-left:0}
+.stars{color:#ffd166;letter-spacing:2px}
+
+.trust{border-bottom:1px solid var(--line)}
+.trust ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:28px 0}
+.trust li{display:flex;align-items:center;gap:12px;font-weight:500;font-size:15px}
+.trust li span{width:40px;height:40px;border-radius:50%;background:var(--mint);color:var(--acc2);display:grid;place-items:center;flex:none}
+@media(max-width:860px){.trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.about h2 em{font-style:normal;color:#9db3ac}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.duo img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+@media(max-width:700px){.duo{grid-template-columns:1fr}}
+
+.svcband{background:var(--soft)}
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.svc img{border-radius:20px;aspect-ratio:3/2;object-fit:cover;width:100%;margin-bottom:18px}
+.svc p{color:var(--mute);font-size:15px;margin:8px 0 12px}
+.svc a{font-weight:600;font-size:15px;color:var(--acc2);text-decoration:none}
+@media(max-width:900px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svcs{grid-template-columns:1fr}}
+
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.why div{background:var(--soft);border-radius:22px;padding:28px}
+.why span{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;margin-bottom:34px}
+.why p{color:var(--mute);font-size:15px;margin-top:10px}
+@media(max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.why{grid-template-columns:1fr}}
+
+.dark{background:var(--dark);color:#fff}
+.dark .head p{color:rgba(255,255,255,.7)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.steps div{border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:28px}
+.steps b{display:inline-block;font-size:13px;font-weight:600;padding:5px 12px;border-radius:99px;background:rgba(14,159,126,.2);color:#7ee6c8;margin-bottom:26px}
+.steps p{color:rgba(255,255,255,.7);font-size:15px;margin-top:10px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.plan{border:1px solid var(--line);border-radius:26px;padding:32px;display:flex;flex-direction:column}
+.plan.hot{background:var(--dark);color:#fff;border-color:var(--dark)}
+.plan .price{font-size:52px;font-weight:600;letter-spacing:-.03em;margin:18px 0 2px}
+.plan .price small{font-size:16px;font-weight:500;color:var(--mute)}
+.plan.hot .price small,.plan.hot .sub{color:rgba(255,255,255,.7)}
+.plan .sub{color:var(--mute);font-size:15px}
+.plan ul{list-style:none;padding:0;margin:24px 0 28px;display:grid;gap:10px;font-size:15px;flex:1}
+.plan li{display:flex;gap:10px}.plan li svg{color:var(--acc);flex:none;margin-top:4px}
+.plan .btn{align-self:flex-start}
+@media(max-width:900px){.plans{grid-template-columns:1fr}}
+
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;font-weight:600;font-size:19px;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acc);font-size:24px;line-height:1}details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin-top:12px}
+@media(max-width:860px){.faq{grid-template-columns:1fr}}
+
+.quote{background:var(--mint);border-radius:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding:clamp(28px,5vw,64px)}
+.quote>div>p{color:var(--mute);margin-top:16px;max-width:44ch}
+.quote img{border-radius:22px;margin-top:28px;aspect-ratio:16/10;object-fit:cover}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:#fff;border-radius:24px;padding:26px;align-content:start}
+label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mute)}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:100px;resize:vertical}
+form .btn{justify-content:center;padding-right:22px}
+.ok{display:none;padding:14px;border-radius:14px;background:var(--mint);color:var(--acc2);font-weight:600;font-size:15px}
+@media(max-width:860px){.quote{grid-template-columns:1fr}}
+@media(max-width:480px){form{grid-template-columns:1fr}}
+
+footer{background:var(--dark);color:rgba(255,255,255,.7);margin-top:clamp(60px,8vw,110px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding-block:44px;font-size:14px}
+footer .logo{color:#fff}
+footer ul{display:flex;flex-wrap:wrap;gap:22px;list-style:none;margin:0;padding:0}footer a{text-decoration:none}
+.demo{text-align:center;font-size:13px;color:rgba(255,255,255,.5);padding:0 16px 26px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><b><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 6.5 6 10a6 6 0 0 1-12 0c0-3.5 3-6 6-10z"/></svg></b>Freshnest</a>
+    <nav><a href="#about">About</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#quote">Contact</a></nav>
+    <a class="btn" href="#quote">Request a quote<i><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img src="img/hero.webp" alt="A bright, spotless living room with large windows and neutral sofas">
+  <div class="wrap">
+    <span class="pill">Home & office cleaning in Portland</span>
+    <h1>Come home to calm, clean and fresh.</h1>
+    <p class="lead">Weekly upkeep or a top-to-bottom deep clean, Freshnest gives you back your evenings and weekends with a careful, friendly team you can trust with your keys.</p>
+    <div class="ctas">
+      <a class="btn" href="#quote">Get a free quote<i><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a>
+      <a class="btn light" href="#services">Our services<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+    </div>
+    <div class="rating">
+      <div class="av"><span style="background:#ffd6c9">JM</span><span style="background:#d8f3e8">AR</span><span style="background:#dfe6ff">LK</span><span style="background:#fff2c4">SB</span></div>
+      <div><span class="stars">★★★★★</span><br>4.9 average from 300+ homes cleaned (sample)</div>
+    </div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><ul id="trust"></ul></div></div>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="pill">About Freshnest</span><h2 style="margin-top:18px">A cleaner home, a lighter week. <em>Your space should feel like a place to recharge.</em></h2></div>
+      <div><p>We are a small, local team that treats every home like our own: the same cleaners each visit, a clear checklist, and eco-friendly products that are safe around kids and pets.</p><a class="btn ghost" style="margin-top:22px;padding-right:22px" href="#quote">Meet the team</a></div>
+    </div>
+    <div class="duo"><img src="img/window.webp" alt="A Freshnest cleaner wiping a window frame"><img src="img/kitchen.webp" alt="A clean, bright kitchen with an island and pendant lights"></div>
+  </div>
+</section>
+
+<section class="band svcband" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="pill">Our services</span><h2 style="margin-top:18px">The right clean for your space.</h2></div>
+      <p>Choose a one-time refresh or a regular routine. We'll tailor the checklist to the rooms and details that matter most to you.</p>
+    </div>
+    <div class="svcs" id="svcs"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head"><div><span class="pill">Why Freshnest</span><h2 style="margin-top:18px">Care you can see in the details.</h2></div><p>A great clean is more than shiny surfaces. It's knowing who is in your home and that nothing is missed.</p></div>
+    <div class="why" id="why"></div>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="wrap">
+    <div class="head"><div><span class="pill">How it works</span><h2 style="margin-top:18px">Booked in minutes, spotless in hours.</h2></div><p>No long calls or back-and-forth. Tell us about your space and we handle the rest.</p></div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="pricing">
+  <div class="wrap">
+    <div class="head"><div><span class="pill">Pricing</span><h2 style="margin-top:18px">Simple plans, no surprises.</h2></div><p>Prices for a standard 2-bedroom home. We confirm your exact price before the first visit.</p></div>
+    <div class="plans" id="plans"></div>
+    <p style="font-size:13px;color:var(--mute);margin-top:18px">Sample prices for this demo website.</p>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap faq"><div><span class="pill">FAQ</span><h2 style="margin-top:18px">Questions, answered.</h2></div><div id="faqs"></div></div>
+</section>
+
+<section class="wrap" id="quote">
+  <div class="quote">
+    <div>
+      <span class="pill" style="background:#fff">Free quote</span>
+      <h2 style="margin-top:18px">Tell us about your space.</h2>
+      <p>We reply within one working hour with a fixed price and the next available times.</p>
+      <img src="img/living.webp" alt="A calm, tidy living room with soft cream furniture">
+    </div>
+    <form id="f" novalidate>
+      <label>Name<input id="name" autocomplete="name"></label>
+      <label>Phone<input id="phone" type="tel" autocomplete="tel"></label>
+      <label class="full">Email<input id="email" type="email" autocomplete="email"></label>
+      <label>Service<select id="service"><option>Recurring cleaning</option><option>Deep cleaning</option><option>Move-in / move-out</option><option>Office cleaning</option><option>Kitchen & bathroom</option></select></label>
+      <label>Home size<select id="size"><option>Studio / 1 bed</option><option>2 bedrooms</option><option>3 bedrooms</option><option>4+ bedrooms</option><option>Office</option></select></label>
+      <label class="full">Anything we should know?<textarea id="msg" placeholder="Pets, parking, rooms to focus on…"></textarea></label>
+      <button class="btn full" type="submit">Get my free quote<i><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i></button>
+      <div class="ok full" id="ok" role="status">Thanks! This is a demo form, so nothing was sent.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><b><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 6.5 6 10a6 6 0 0 1-12 0c0-3.5 3-6 6-10z"/></svg></b>Freshnest</a>
+    <ul><li><a href="#services">Services</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Contact</a></li></ul>
+    <span>(503) 555-0187 · Mon–Sat 8am–6pm</span>
+  </div>
+  <p class="demo">Demo website by Leventec. Freshnest is a sample company; photos from Unsplash.</p>
+</footer>
+
+<script>
+{
+const I={home:'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>',star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',msg:'<path d="M21 12a8 8 0 0 1-11.7 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>',list:'<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',heart:'<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>',leaf:'<path d="M11 20A7 7 0 0 1 4 13c0-6 7-9 16-9 0 9-3 16-9 16z"/><path d="M4 20c3-4 6-6 10-8"/>',check:'<path d="M20 6 9 17l-5-5"/>'};
+const s=n=>`<svg viewBox="0 0 24 24">${I[n]}</svg>`,$=i=>document.getElementById(i);
+$('trust').innerHTML=[['home','Locally owned team'],['cal','Flexible plans'],['leaf','Eco-friendly products'],['star','Same cleaners every visit']].map(([i,t])=>`<li><span>${s(i)}</span>${t}</li>`).join('');
+$('svcs').innerHTML=[['vacuum','Recurring home cleaning','Weekly or fortnightly cleans that keep everyday mess under control.'],['spray','Deep cleaning','Extra attention for skirting boards, appliances and high-touch areas.'],['living','Move-in / move-out','A detailed clean so you can hand back the keys or settle in fresh.'],['office','Office cleaning','After-hours cleans that keep your workspace tidy and welcoming.'],['bathroom','Kitchen & bathroom refresh','Limescale, grease and grout tackled in the rooms that work hardest.'],['laundry','Custom cleaning','Laundry, organising or a one-off party clean. Tell us what you need.']].map(([i,t,d])=>`<div class="svc"><img src="img/${i}.webp" alt="" loading="lazy"><h3>${t}</h3><p>${d}</p><a href="#quote">Get a price →</a></div>`).join('');
+$('why').innerHTML=[['cal','A plan that fits','One-off or regular visits, rescheduled any time with 24 hours notice.'],['list','Detailed checklists','Every room follows a checklist, and you can add your own priorities.'],['msg','Friendly updates','A text before arrival and a quick photo summary when we finish.'],['heart','Respect for your home','Vetted, insured cleaners who treat your space with care.']].map(([i,t,d])=>`<div><span>${s(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join('');
+$('steps').innerHTML=[['Step one','Request a quote','Share your home size and the clean you need in under a minute.'],['Step two','Get a fixed price','We send a clear price and the next available times.'],['Step three','We clean','Your regular team arrives on time with everything they need.'],['Step four','Relax','Love it, or we come back within 24 hours to make it right.']].map(([b,t,d])=>`<div><b>${b}</b><h3>${t}</h3><p>${d}</p></div>`).join('');
+const li=a=>a.map(x=>`<li>${s('check')}${x}</li>`).join('');
+$('plans').innerHTML=[['One-time','$149','per visit','',['Full home clean','All supplies included','Kitchen & bathrooms detailed']],['Fortnightly','$119','per visit','hot',['Same cleaners every time','Priority scheduling','Free fridge clean monthly','Skip a visit any time']],['Weekly','$99','per visit','',['Our best rate','Same cleaners every time','Laundry add-on discount']]].map(([t,p,u,h,f])=>`<div class="plan ${h}"><h3>${t}</h3><div class="price">${p} <small>${u}</small></div><p class="sub">${h?'Most popular':'Standard 2-bed home'}</p><ul>${li(f)}</ul><a class="btn" href="#quote">Choose plan<i><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a></div>`).join('');
+$('faqs').innerHTML=[['Do I need to be home?','No. Many clients leave a key or door code. Your cleaner texts when they arrive and when they finish.'],['Do you bring supplies?','Yes, we bring all equipment and eco-friendly products. Prefer your own? Just let us know.'],['Are your cleaners insured?','Every cleaner is background-checked, trained and fully insured.'],['What if I am not happy?','Tell us within 24 hours and we come back to re-clean the area free of charge.'],['Can I change or skip a visit?','Yes, with 24 hours notice, from a quick text or email.']].map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+$('f').addEventListener('submit',e=>{e.preventDefault();if(!$('name').value.trim()){$('name').focus();return}$('ok').style.display='block';e.target.reset()});
+}
+</script>
+</body>
+</html>
